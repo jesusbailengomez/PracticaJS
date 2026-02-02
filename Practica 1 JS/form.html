@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>Formulario de registro</title>
+    </head>
+    <body>
+        <form action="./ws/crearUsuario.php" method="post">
+            
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+            <br><br>
+
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos">
+            <br><br>
+
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+
+            <label for="telefono">Telefono:</label>
+            <input type="text" id="telefono" name="telefono">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email">
+            <br><br>
+
+            <label for="sexo">Sexo:</label>
+            <br>
+            <input type="radio" id="hombre" name="sexo" value="hombre">Hombre
+            <input type="radio" id="mujer" name="sexo" value="mujer">Mujer
+            <br><br>
+            <input type="submit" value="Enviar">
+
+        </form>
+    </body>
+</html>
